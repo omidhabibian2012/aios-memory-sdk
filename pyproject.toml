@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aios-project-memory"
+version = "0.1.0"
+description = "Local, portable project checkpoints for AI-assisted workflows"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+readme = "README.md"
+
+[project.scripts]
+aios-memory = "aios_memory.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["aios_memory*"]
